@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Instagram Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <h2>Instagram</h2>
+  <div class="nav-icons">
+    <i class="fa-solid fa-house"></i>
+    <i class="fa-solid fa-paper-plane"></i>
+    <i class="fa-solid fa-square-plus"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-user"></i>
+  </div>
+</div>
+
+<!-- Stories -->
+<div class="stories">
+  <div class="story"><img src="https://i.pravatar.cc/100?img=1"><p>You</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/100?img=2"><p>Alex</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/100?img=3"><p>Sam</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/100?img=4"><p>John</p></div>
+</div>
+
+<!-- Feed -->
+<div class="feed">
+
+  <!-- Post 1 (Image) -->
+  <div class="post">
+    <div class="post-header">
+      <img src="https://i.pravatar.cc/100?img=5">
+      <span>nature_world</span>
+    </div>
+
+    <img class="post-img" src="https://picsum.photos/600/500?random=1">
+
+    <div class="post-actions">
+      <i class="fa-regular fa-heart like"></i>
+      <i class="fa-regular fa-comment"></i>
+      <i class="fa-regular fa-paper-plane"></i>
+      <i class="fa-regular fa-bookmark save"></i>
+    </div>
+
+    <p class="likes">0 likes</p>
+    <p><b>nature_world</b> Beautiful nature 🌿</p>
+  </div>
+
+  <!-- Post 2 (Video) -->
+  <div class="post">
+    <div class="post-header">
+      <img src="https://i.pravatar.cc/100?img=6">
+      <span>travel_vibes</span>
+    </div>
+
+    <video class="post-img" controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+    <div class="post-actions">
+      <i class="fa-regular fa-heart like"></i>
+      <i class="fa-regular fa-comment"></i>
+      <i class="fa-regular fa-paper-plane"></i>
+      <i class="fa-regular fa-bookmark save"></i>
+    </div>
+
+    <p class="likes">0 likes</p>
+    <p><b>travel_vibes</b> Exploring the world ✈️</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
